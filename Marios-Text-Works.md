@@ -1,8 +1,9 @@
-# Table of contents
+# Table of content
 1. [Introduction](#Introduction)
 2. [Table One](#Table-One)
 3. [Image](#Image)
-4. [Contact](#Contact)
+4. [Example Video](#Example-Video)
+5. [Contact](#Contact)
 # Introduction
 ## What is this about?
 Welcome to the showcase-mkohlmann wiki! I am happy you found this site.
@@ -17,5 +18,18 @@ The second line in column 1 | This is the second line in column 2 | This text be
 # Image
 ![aerial photo beach front](https://github.com/mariokohlmann/showcase-mkohlmann/blob/main/Beachfront.png)  
 * Back to [Table of content](#Table-of-content)
+
+# Example Video
+This is just an example of a video embedded into this wiki site.
+<div align="left">
+  <a href="https://www.youtube.com/watch?v=Mz-8GCjNEw0">
+  <img src="https://img.youtube.com/vi/Mz-8GCjNEw0/0.jpg" style="width:100%;">
+  </a>
+</div>  
+  
+
+* Back to [Table of content](#Table-of-content)  
+
 # Contact
-If you want to know more about me and my work you're very welcome to [e-mail](mailto:kohlmann.mario@outlook.de) me.
+If you want to know more about me and my work you're very welcome to [e-mail](mailto:kohlmann.mario@outlook.de) me.  
+* Back to [Table of content](#Table-of-content)
