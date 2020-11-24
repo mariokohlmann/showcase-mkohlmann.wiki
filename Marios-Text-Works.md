@@ -20,7 +20,7 @@ The second line in column 1 | This is the second line in column 2 | This text be
 * Back to [Table of content](#Table-of-content)
 
 # Example Video
-This is just an example of a video embedded into this wiki site.
+This is just an example of a video linked on this wiki site.
 <div align="left">
   <a href="https://www.youtube.com/watch?v=Mz-8GCjNEw0">
   <img src="https://img.youtube.com/vi/Mz-8GCjNEw0/0.jpg" style="width:100%;">
