@@ -3,7 +3,8 @@
 2. [Table One](#Table-One)
 3. [Image](#Image)
 4. [Example Video](#Example-Video)
-5. [Contact](#Contact)
+5. [Quick Instruction for the Calculator App](#Quick-Instruction-for-the-Calculator-App)
+6. [Contact](#Contact)
 # Introduction
 ## What is this about?
 Welcome to the showcase-mkohlmann wiki! I am happy you found this site.
@@ -27,6 +28,27 @@ This is just an example of a video linked on this wiki site.
   </a>
 </div>  
   
+* Back to [Table of content](#Table-of-content)  
+ 
+# Quick Instruction for the Calculator App
+## WHAT IS CALCULATOR?
+Calculator is an app to perform simple calculations. You can add, subtract, multiply and divide.  
+The app also has a scientific mode. But this is not covered in this quick instruction.
+## SCENARIO
+Imagine that you are at a coffee shop. You order a coffee for 1$ and a sandwich for 2$. You use the Calculator app on your iPhone to add the prices of your coffee and your sandwich.
+## START THE CALCULATOR
+1. Go to the Home Screen of your iPhone.
+2. Strike with one finger down on your Home Screen. The Spotlight search appears on your screen.
+3. Type in the search field "Calculator". The first search result is the Calculator app.
+4. Tap on the first search result. The Calculator app is now started on your iPhone.
+## ADD NUMBERS
+1. Tap on the first number: 1
+2. Tap on the +
+3. Tap the second number: 2
+4. Tap the =  
+The result of 1 + 2 appears in the display. The result is 3.  
+  
+Now you know how to add numbers with the Calculator app on your iPhone.  
 
 * Back to [Table of content](#Table-of-content)  
 
