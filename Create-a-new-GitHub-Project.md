@@ -6,5 +6,12 @@
 5. Click in the password line and enter your password.
 6. Click the Sign in button to access your github account
 # You don't have a Github login?
-You have to sign up to create a Github account.
+You have to sign up to create a project in Github.  
 To create an Github account click on this link: https://github.com/join?source=login
+# Create your project
+1. Click on the Project icon
+2. Click on the button Create a project.
+3. Enter a Project board name.
+4. Optionally describe the new project. You may also do this later.
+5. Choose a template.
+6. Click on create project after you have made your settings.
