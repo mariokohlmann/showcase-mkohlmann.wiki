@@ -6,17 +6,21 @@
 5. [Quick Instruction for the Calculator App](#Quick-Instruction-for-the-Calculator-App)
 6. [Sample Chart: Buy a bus ticket in Sofia](#Sample-Chart-Buy-a-bus-ticket-in-Sofia)
 7. [Contact](#Contact)
+
 # Introduction
+
 ## What is this about?
 Welcome to the showcase-mkohlmann wiki! I am happy you found this site.
 Here I will show the work I do in technical writing such as user guides, manuals, and help articles for software products.  
 * Back to [Table of content](#Table-of-content)
+
 # Table One
 | column 1 | column 2 | column 3 |
 --- | --- | --- 
 | This is the text for column 1 | Here is the content for column 2 | That is the text for column 3 |
 The second line in column 1 | This is the second line in column 2 | This text belongs to the second line of column 3 |  
 * Back to [Table of content](#Table-of-content)
+
 # Image
 ![aerial photo beach front](https://github.com/mariokohlmann/showcase-mkohlmann/blob/main/Beachfront.png)  
 * Back to [Table of content](#Table-of-content)
@@ -27,21 +31,24 @@ This is just an example of a video linked on this wiki site.
   <a href="https://www.youtube.com/watch?v=Mz-8GCjNEw0">
   <img src="https://img.youtube.com/vi/Mz-8GCjNEw0/0.jpg" style="width:100%;">
   </a>
-</div>  
-  
+</div>   
 * Back to [Table of content](#Table-of-content)  
  
 # Quick Instruction for the Calculator App
+
 ## WHAT IS CALCULATOR?
 Calculator is an app to perform simple calculations. You can add, subtract, multiply and divide.  
 The app also has a scientific mode. But this is not covered in this quick instruction.
+
 ## SCENARIO
 Imagine that you are at a coffee shop. You order a coffee for 1$ and a sandwich for 2$. You use the Calculator app on your iPhone to add the prices of your coffee and your sandwich.
+
 ## START THE CALCULATOR
 1. Go to the Home Screen of your iPhone.
 2. Strike with one finger down on your Home Screen. The Spotlight search appears on your screen.
 3. Type in the search field "Calculator". The first search result is the Calculator app.
 4. Tap on the first search result. The Calculator app is now started on your iPhone.
+
 ## ADD NUMBERS
 1. Tap on the first number: 1
 2. Tap on the +
@@ -52,6 +59,7 @@ The result of 1 + 2 appears in the display. The result is 3.
 Now you know how to add numbers with the Calculator app on your iPhone.  
 
 * Back to [Table of content](#Table-of-content)  
+
 # Sample Chart: Buy a bus ticket in Sofia  
 ![Chart How to buy a bus ticket in Sofia](https://github.com/mariokohlmann/showcase-mkohlmann/blob/main/buyBusTicket_exercise.png)  
 * Back to [Table of content](#Table-of-content)  
