@@ -4,7 +4,8 @@
 3. [Image](#Image)
 4. [Example Video](#Example-Video)
 5. [Quick Instruction for the Calculator App](#Quick-Instruction-for-the-Calculator-App)
-6. [Contact](#Contact)
+6. [Sample Chart: Buy a bus ticket in Sofia](#Sample-Chart:-Buy-a-bus-ticket-in-Sofia)
+7. [Contact](#Contact)
 # Introduction
 ## What is this about?
 Welcome to the showcase-mkohlmann wiki! I am happy you found this site.
@@ -51,6 +52,7 @@ The result of 1 + 2 appears in the display. The result is 3.
 Now you know how to add numbers with the Calculator app on your iPhone.  
 
 * Back to [Table of content](#Table-of-content)  
+# Sample Chart: Buy a bus ticket in Sofia  
 
 # Contact
 If you want to know more about me and my work you're very welcome to [e-mail](mailto:kohlmann.mario@outlook.de) me.  
