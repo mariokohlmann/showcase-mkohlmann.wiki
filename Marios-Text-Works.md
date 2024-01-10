@@ -1,6 +1,7 @@
 # Table of content
 1. [Introduction](#Introduction)
 2. [Table One](#Table-One)
+3. [Table Two](#Table-Two)
 3. [Image](#Image)
 4. [Example Video](#Example-Video)
 5. [Quick Instruction for the Calculator App](#Quick-Instruction-for-the-Calculator-App)
@@ -15,10 +16,20 @@ Here I will show the work I do in technical writing such as user guides, manuals
 * Back to [Table of content](#Table-of-content)
 
 # Table One
-| column 1 | column 2 | column 3 |
+| Name | Surname | Adress |
 --- | --- | --- 
-| This is the text for column 1 | Here is the content for column 2 | That is the text for column 3 |
-The second line in column 1 | This is the second line in column 2 | This text belongs to the second line of column 3 |  
+| Brown | Gordon | 45 Oak Road |
+Smith | Susan | 399b Houston Blvd. |  
+* Back to [Table of content](#Table-of-content)
+
+# Table Two
+## Table structure
+Die folgende Tabelle zeigt, wie Tabellen in GitHub aufgebaut werden können.
+| column 1 | column 2 | column 3 | column 4 |
+--- | --- | --- | ---
+| Text | in | the first | line |
+| Text | in | the second | line |
+| Text | in | the third | line |
 * Back to [Table of content](#Table-of-content)
 
 # Image
